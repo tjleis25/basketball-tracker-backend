@@ -22,6 +22,12 @@ training sessions, and performance visualization.
 - JUnit 5
 - Mockito
 
+## Companion Frontend
+
+The frontend is built using React, TypeScript, and Vite.
+
+[Basketball Development Tracker — Frontend](https://github.com/tjleis25/basketball-tracker-frontend)
+
 ## Architecture
 
 The application follows a layered architecture with separation
